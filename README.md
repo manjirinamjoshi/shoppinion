@@ -1,6 +1,8 @@
-# Soundbar Review Spider Plot Comparison App
+# Shoppinion 🕸️🛒
 
-This Streamlit web application allows users to compare up to 5 soundbar products based on customer reviews using advanced ML/LLM analysis. The app automatically suggests and quantifies product attributes from review text, then visualizes the comparison as a spider (radar) plot.
+AI-powered product comparison tool that transforms customer reviews into actionable insights. Shoppinion uses advanced ML/LLM analysis to automatically extract and quantify product attributes from review text, then visualizes comparisons as interactive spider (radar) plots with "Best For" recommendations.
+
+**Compare products across multiple categories:** soundbars, juicers, running shoes, and more!
 
 ## Features
 - Load and analyze reviews from `soundbar_reviews.csv`

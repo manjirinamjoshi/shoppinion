@@ -6,8 +6,8 @@ from plotting import create_spider_plot
 
 load_dotenv()
 
-st.set_page_config(page_title="Product Review Spider Plot Comparison", layout="wide")
-st.title("Product Review Spider Plot Comparison")
+st.set_page_config(page_title="Shoppinion - AI Product Comparison", layout="wide")
+st.title("🕸️ Shoppinion - AI Product Comparison")
 
 # Product category selection
 categories = get_available_product_categories()

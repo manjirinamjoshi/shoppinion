@@ -1,0 +1,15 @@
+Adhere to Core Coding Principles 
+Use clear, descriptive, and unambiguous names for variables, functions, and classes.
+Follow language-specific idiomatic styles and conventions, including formatting, naming, and structure.
+Prioritize clarity and readability over unnecessary complexity or extreme brevity.
+Implement the Single Responsibility Principle (SRP), keeping units of code small and focused on a single responsibility.
+Avoid code duplication by utilizing functions, classes, and modular structures (DRY principle). 
+Implement explicit error handling and validate inputs early (Fail Fast). 
+Document AI usage and explain function/class purpose.
+Keep comments concise and up-to-date. 
+Validate and sanitize all external inputs.
+Use environment variables for sensitive information instead of hardcoding.
+Utilize parameterized queries for database interactions and be mindful of dependency security.
+Follow the principle of least privilege. 
+Write & execute and test comprehensive unit tests.
+Plan & conduct code reviews.
